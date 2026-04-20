@@ -1,0 +1,12 @@
+{
+  "name": "simple-shooter-server",
+  "version": "1.0.0",
+  "description": "Minimal multiplayer shooter server with Socket.IO",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "socket.io": "^4.8.1"
+  }
+}
